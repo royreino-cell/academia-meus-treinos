@@ -19,10 +19,15 @@
 <main>
   <section id="tab-inicio" class="tab active">
     <div id="activeBanner" class="card hidden"></div>
-    <h2>Treinos</h2>
+    <h2>Meu plano — 3 treinos</h2>
+    <p class="hint">Treinos A, B e C editáveis: toque em <b>Editar</b> e escolha os aparelhos por grupo muscular.</p>
     <div id="templateList"></div>
-    <button id="btnNewTemplate" class="primary big">+ Novo treino</button>
+    <button id="btnNewTemplate" class="big">+ Novo treino extra</button>
     <p class="hint">Seus dados ficam só neste aparelho.</p>
+  </section>
+
+  <section id="tab-corpo" class="tab">
+    <div id="bodyArea"></div>
   </section>
 
   <section id="tab-treinar" class="tab">
@@ -90,6 +95,7 @@
 
 <nav>
   <button data-tab="inicio" class="active">🏠<span>Início</span></button>
+  <button data-tab="corpo">🧍<span>Corpo</span></button>
   <button data-tab="treinar">🏋️<span>Treinar</span></button>
   <button data-tab="historico">📅<span>Histórico</span></button>
   <button data-tab="evolucao">📈<span>Evolução</span></button>
